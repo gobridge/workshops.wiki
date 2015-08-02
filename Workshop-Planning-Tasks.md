@@ -67,8 +67,6 @@ A few of the things you'll do:
 
 When people join a Go meetup to attend a workshop, they don't always realize that by default they will be getting mail from the group. In one of your emails, it's helpful to address that and explain where the email setting are or encourage them to filter the messages (but still pay attention! for future learning!). 
 
-You can find templates for emails in the [[materials section|materials]] under "Communication".
-
 ### <a name="childcare"/>Arrangements for Children
 * What we offer is a supervised play area. Since parents are nearby and ultimately responsible for their kids, we do not provide full child care with all that implies.  We use experienced babysitters or trusted volunteers.  We have never had professional child care facility or staff.  
 * Anecdotally, few people will bring kids, but knowing it is available will often allow parents to immediately RSVP, even if later a partner can take the kids; people more frequently need nursing/pumping space
