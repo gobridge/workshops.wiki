@@ -24,4 +24,4 @@ If there's an after-party sponsor:
 * Use drink tickets (either pre-made or just rip up a piece of paper)
 * Let the bartender know to put these drinks on the tab
 * If you have extra money, it's nice to get some appetizers to share
-* See [the sample budget](https://github.com/gobridge/docs/wiki/Sample-budget) for an example
+* See [the sample budget](https://github.com/gobridge/organizing/wiki/Sample-budget) for an example
