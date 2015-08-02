@@ -63,5 +63,3 @@ Recommendations:
 Really successful workshops are part of an ecosystem, so that after the workshop is over, there is a community for students to join. It seems to work best when there is a community, events, and resources available locally.
 
 If there isn't already a monthly meetup, plan to start one after the workshop. If you have a large enough community and a founding team with stamina, plan a series of workshops, so that workshop graduates can come back and TA the next workshop. Learn, understand, practice, teach is a powerful sequence.
-
-### [[Home]]
