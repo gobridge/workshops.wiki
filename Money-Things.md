@@ -7,11 +7,11 @@ Most of the information here is for the latter situation, but the Finance Team s
 
 ### Finance Team
 
-The Finance Team is comprised of Veronica Lopez, and she can be reached at [GoBridge](gobridge@ardanlabs.com).
+The Finance Team is comprised of Veronica Lopez, and she can be reached at [GoBridge](mailto:gobridge@ardanlabs.com).
 
 ## Financing Workshops in New Cities
 
-If there's never been a workshop in your area, or if it's been a long time, email [GoBridge](gobridge@ardanlabs.com) early in the workshop planning. The Finance Team can help you put your budget together and form a fundraising plan.
+If there's never been a workshop in your area, or if it's been a long time, email [GoBridge](mailto:gobridge@ardanlabs.com) early in the workshop planning. The Finance Team can help you put your budget together and form a fundraising plan.
 
 When you write to us, include the following:
 
