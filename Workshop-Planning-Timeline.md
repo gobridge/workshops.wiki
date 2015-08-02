@@ -52,4 +52,4 @@ _This timeline was created with big workshops (50-100 students) in mind, so if y
 * [Get reimbursed](aftermath/#wiki-reimburse)
 * [Update this wiki with your brilliant discoveries](aftermath/#wiki-updatewiki)
 
-### [[Back to Home]]
+### [[Home]]
