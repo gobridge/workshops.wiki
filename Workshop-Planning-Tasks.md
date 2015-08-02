@@ -1,3 +1,5 @@
+[[Home]] | [[Workshop Planning Timeline]]
+
 ## When You Sign Up
 
 ### <a name="joinlistserve"/>Join the email mailing list
@@ -82,3 +84,5 @@ You can find templates for emails in the [[materials section|materials]] under "
 
 ### <a name="levels"/>Figure out student class levels
 * Set up a rough guesstimate of number of classes and sizes. It is very helpful to arrange the sections again the night before, after everyone has checked in at the installfest; that way you have a much better idea of what your actual workshop attendance will be. The computer's arrangement can be manually rearranged by drag-n-drop.   
+
+[[Home]] | [[Workshop Planning Timeline]]
