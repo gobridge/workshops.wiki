@@ -21,5 +21,3 @@ Seriously, it would be great if you edited this wiki to make it better! :heart: 
 #### Help us help you :heart: 
 
 We have a lot of past organizers who can help you figure out what to do. Email gobridge@ardanlabs.com and we'll introduce you to an organizing mentor!
-
-### [[Go Home|Home]]
