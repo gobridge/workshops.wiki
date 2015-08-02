@@ -47,7 +47,7 @@ If your donor would like to be invoiced for their tax-deductible donation, you c
 
 If a donor wants to send a check, it can be sent to:
   
-GoBridge
+GoBridge  
 c/o School Factory  
 Shops of the Grand Ave  
 Plankinton Building  
