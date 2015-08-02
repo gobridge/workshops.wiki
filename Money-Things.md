@@ -45,20 +45,8 @@ Here are some figures from a previous workshop to give you an idea of how much t
 
 GoBridge is a project of Bridge Foundry, which is part of School Factory, a 501(c)(3) organization. This means that we can accept tax-deductible donations.
 
-If your donor would like to be invoiced for their tax-deductible donation, you can request it using [these instructions](https://atrium.schoolfactory.org/bridgefoundry/node/108426).
-
-### Donations via Check
-
-If a donor wants to send a check, it can be sent to:
-  
-GoBridge  
-c/o School Factory  
-Shops of the Grand Ave  
-Plankinton Building  
-161 W Wisconsin Ave, #2  
-Milwaukee, WI 53203
-
-Please have them include the city of your chapter in the memo line.
+### Donations
+If a donor would like to make a donation or if your donor would like to be invoiced for their tax-deductible donation, they can find the [instructions here](https://atrium.schoolfactory.org/bridgefoundry/node/108426).
 
 ### Workshop Grants
 
