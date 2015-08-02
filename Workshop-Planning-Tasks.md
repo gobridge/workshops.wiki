@@ -10,7 +10,7 @@ As described in the [organizers repo](https://github.com/gobridge/organizing#kic
 The GoBridge meta-organizers have introduced you via email to the contact person at the venue. You'll want to confirm that the dates still work for them, how much room they have, and lots of other details. So many, in fact, that we have a whole separate page: [[hosting venue questions|hosting venue questions]].
 
 ### <a name="calendarlisting'/>Add your workshop to the GoBridge website calendar
-_We are working to set this up_.
+> To do: setup calendar system for this.
 
 ### <a name="meetmentor"/>Meet your mentor
 If this is your first time organizing, the meta-organizers will set you up with a mentor to answer questions as they arise. Say hello now, in person or in the ether!
