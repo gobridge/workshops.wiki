@@ -16,7 +16,8 @@ _This timeline was created with big workshops (50-100 students) in mind, so if y
 * [Check in with Veronica to include your workshop in the GoBridge Calendar](Workshop-Planning-Tasks/#wiki-calendarlisting)
 
 ### Somewhere around 3 weeks before
-* [Post the event on `TBA`]()
+* Post the event using Meetup.com or EventBrite.
+* Use social media or local meetup groups to announce the event.
 
 ### Two Weeks Before
 * [Arrange catering](Workshop-Planning-Tasks/#wiki-catering)
