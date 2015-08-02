@@ -2,7 +2,7 @@ Want to plan a GoBridge workshop? :smile: AWESOME! :smile:
 
 There are a lot of different ways to organize a workshop, so we've written down some of the ways that have worked for us in the past. These are suggestions, many of which are meant specifically to help with planning large events, so many of them won't apply to smaller workshops.
 
-#### Planning the first workshop in a new place? Or a workshop with <20 students?
+#### Planning the first workshop in a new place? Or a workshop with less than 20 students?
 You should check out the [[Minimum Viable Workshop]]. A lot of the detail we go into in the Workshop Planning Timeline is for much larger events, which doesn't apply to you! :+1: 
 
 #### Planning a big workshop?
