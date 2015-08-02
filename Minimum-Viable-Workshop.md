@@ -64,4 +64,4 @@ Really successful workshops are part of an ecosystem, so that after the workshop
 
 If there isn't already a monthly meetup, plan to start one after the workshop. If you have a large enough community and a founding team with stamina, plan a series of workshops, so that workshop graduates can come back and TA the next workshop. Learn, understand, practice, teach is a powerful sequence.
 
-### [[Back to Home]]
+### [[Home]]
