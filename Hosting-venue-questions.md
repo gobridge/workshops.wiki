@@ -1,5 +1,3 @@
-Location Questionnaire
-
 ### Space
 * Who will be the company's liaison to contact if any questions/problems arise during the workshop?  What is their contact information?  During parts of the workshop will they be on-site?
 * Which rooms/spaces are available for workshop use?
