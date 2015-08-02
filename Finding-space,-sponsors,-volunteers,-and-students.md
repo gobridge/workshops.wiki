@@ -1,3 +1,5 @@
+[[Home]] | [[Planning Workshop Timesheet]]
+
 <a name="find_community"/>
 ## Identify existing communities to collaborate with
 If you're not already involved with your local Go scene, Google is your friend. First find your local Go user groups; in some cities Meetup.com is a hub for user groups.
