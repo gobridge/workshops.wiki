@@ -1,4 +1,4 @@
-[[Home]] | [[Planning Workshop Timesheet]]
+[[Home]] | [[Workshop Planning Tasks]]
 
 <a name="find_community"/>
 ## Identify existing communities to collaborate with
@@ -69,4 +69,4 @@ Other people who are often interested in GoBridge workshops include:
 
 Now, how are you going to get the word out? Try Meetup.com, posting to local forums, putting flyers in coffee and book shops with a link to a Google form that they can use to say they’ll attend, or connecting with community colleges/local IT businesses in your area to get the word out are also good ways to go.
 
-### [[Home]]
+[[Home]] | [[Workshop Planning Tasks]]
