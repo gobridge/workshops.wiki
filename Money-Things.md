@@ -1,6 +1,6 @@
 [[Home]] | [[Workshop Planning Timeline]]
 
-### Dontating
+## Dontating
 
 There are 2 ways to fund a workshop:
 
@@ -9,7 +9,7 @@ There are 2 ways to fund a workshop:
 
 Most of the information here is for the latter situation, but the Finance Team should be notified either way.
 
-### Finance Team
+## Finance Team
 
 The Finance Team is comprised of Veronica Lopez, and she can be reached at [GoBridge](mailto:gobridge@ardanlabs.com).
 
