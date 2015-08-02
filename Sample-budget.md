@@ -5,7 +5,7 @@ The main expense is catering, but you'll also need a few supplies (pens, nametag
 * $100 for coffee for workshop morning
 * $500-700 for Saturday lunch from a catering service/restaurant
  * Getting food from a grocery store like Whole Foods is way cheaper than hiring a restaurant. I ordered 70 pounds of food (a variety of pasta and regular salads and hummus) for a workshop with about 100 students and volunteers. The total came to $584 and there were leftovers.
-* $300 for [workshop after-party](https://github.com/gobridge/organizing/wiki/_preview#venue-for-the-afterparty)
+* $300 for the workshop after party.
  * Cost for sponsorship is for drinks and tip for 25 volunteers (students pay for drinks).
  * $300/25= $12 per drink & tip (this may be more or less, depending on the venue)
 
