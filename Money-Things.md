@@ -1,5 +1,7 @@
 [[Home]] | [[Workshop Planning Timeline]]
 
+### Dontating
+
 There are 2 ways to fund a workshop:
 
 * Donors can pay vendors directly; OR
