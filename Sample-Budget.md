@@ -13,3 +13,5 @@ The main expense is catering, but you'll also need a few supplies (pens, nametag
 * Name tags and pens shouldn't cost you more than $30.
 * The Installfest instructions tell students to get a sticker from a volunteer when their install has been checked. You'll want to procure stickers from your sponsor if possible, otherwise star stickers work just fine.
 * It's helpful to find a space that has the necessary tables/chairs so that you don't have to worry about renting those. 
+
+[[Templates and Materials]]
