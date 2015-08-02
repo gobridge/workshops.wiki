@@ -1,4 +1,4 @@
-[[Home | Workshop Planning Timeline]]
+[[Home]] | [[Workshop Planning Timeline]]
 
 There are 2 ways to fund a workshop:
 
@@ -70,4 +70,4 @@ If you've fundraised, you can be reimbursed for the workshop expenses by followi
 
 Any chapter can use a customized PayPal button that automatically earmarks donations to their chapter specifically. Instructions for getting a customized button live [here] (https://atrium.schoolfactory.org/bridgefoundry/node/110767).
 
-[[Home] | [Workshop Planning Timeline]]
+[[Home]] | [[Workshop Planning Timeline]]
