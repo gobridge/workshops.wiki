@@ -1,4 +1,4 @@
-[[Home] | [Workshop Planning Timeline]]
+[[Home | Workshop Planning Timeline]]
 
 There are 2 ways to fund a workshop:
 
