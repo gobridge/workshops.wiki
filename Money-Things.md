@@ -11,7 +11,7 @@ Most of the information here is for the latter situation, but the Finance Team s
 
 ## Finance Team
 
-The Finance Team can be reached at [support@golangbridge.org](mailto:support@golangbridge.org).
+The Finance team can be reached at [support@golangbridge.org](mailto:support@golangbridge.org).
 
 ## Financing Workshops in New Cities
 
