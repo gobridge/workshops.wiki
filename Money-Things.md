@@ -11,7 +11,7 @@ Most of the information here is for the latter situation, but the Finance Team s
 
 ## Finance Team
 
-The Finance Team is comprised of Veronica Lopez, and she can be reached at [GoBridge](mailto:gobridge@ardanlabs.com).
+The Finance Team is comprised of Veronica Lopez, and she can be reached at [GoBridge](mailto:support@golangbridge.org).
 
 ## Financing Workshops in New Cities
 
