@@ -1,6 +1,6 @@
 [[Home]] | [[Workshop Planning Timeline]]
 
-## Dontating
+## Donating
 
 There are 2 ways to fund a workshop:
 
