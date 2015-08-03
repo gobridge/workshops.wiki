@@ -11,11 +11,11 @@ Most of the information here is for the latter situation, but the Finance Team s
 
 ## Finance Team
 
-The Finance Team is comprised of Veronica Lopez, and she can be reached at [GoBridge](mailto:support@golangbridge.org).
+The Finance Team can be reached at [support@golangbridge.org](mailto:support@golangbridge.org).
 
 ## Financing Workshops in New Cities
 
-If there's never been a workshop in your area, or if it's been a long time, email [GoBridge](mailto:support@golangbridge.org) early in the workshop planning. The Finance Team can help you put your budget together and form a fundraising plan.
+If there's never been a workshop in your area, or if it's been a long time, email [support@golangbridge.org](mailto:support@golangbridge.org) early in the workshop planning. The Finance Team can help you put your budget together and form a fundraising plan.
 
 When you write to us, include the following:
 
