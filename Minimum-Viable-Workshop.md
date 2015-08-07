@@ -17,6 +17,7 @@ Here’s what you need for a minimum viable workshop:
 Big plusses if you can:
 * Food: Friday dinner (pizza?), Saturday breakfast (bagels?), Saturday lunch (sandwiches?)
 * A playgroup - a space for people to bring their children for a supervised playgroup if needed.
+* Record the event for the global community. Not everyone will have access to your event.
 
 Any number of factors can decide the size of the workshop: the size of the space, the number of teachers available, or the number students interested. If you're striking out on your own, start small and get bigger.
 
