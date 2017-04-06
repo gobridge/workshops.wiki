@@ -13,6 +13,7 @@ Here’s what you need for a minimum viable workshop:
 * Participants 
 * Installfest (usually Friday night)
 * Workshop (usually Saturday day)
+* [Social media](https://twitter.com/golangbridge)
 
 Big plusses if you can:
 * Food: Friday dinner (pizza?), Saturday breakfast (bagels?), Saturday lunch (sandwiches?)
